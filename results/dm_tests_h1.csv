@@ -1,0 +1,6 @@
+,dm_stat,p_value
+Bottom-up ETS,-1.022,0.3228
+"ETS (damped, log)",-0.903,0.3809
+SARIMA + COVID dummy,-1.004,0.3315
+Seasonal naive,-5.829,0.0
+YoY carry-forward,-0.898,0.3832

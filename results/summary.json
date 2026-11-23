@@ -1,0 +1,379 @@
+{
+  "mix": {
+    "2017": {
+      "spend_share": 0.741,
+      "fee_share": 0.084,
+      "nii_share": 0.175
+    },
+    "2019": {
+      "spend_share": 0.709,
+      "fee_share": 0.093,
+      "nii_share": 0.198
+    },
+    "2025": {
+      "spend_share": 0.621,
+      "fee_share": 0.138,
+      "nii_share": 0.24
+    }
+  },
+  "growth_2019_2025": {
+    "total_change_musd": 28673,
+    "revenue_cagr": 0.08795417263131422,
+    "Spend & services": {
+      "change_musd": 13978,
+      "share_of_growth": 0.4875,
+      "line_cagr": 0.0642
+    },
+    "Card fees": {
+      "change_musd": 5951,
+      "share_of_growth": 0.2075,
+      "line_cagr": 0.1628
+    },
+    "Net interest income": {
+      "change_musd": 8744,
+      "share_of_growth": 0.305,
+      "line_cagr": 0.1238
+    }
+  },
+  "covid": {
+    "Spend & services": {
+      "q2_2020_vs_q2_2019": -0.402,
+      "quarters_to_recover": 6,
+      "yoy_std_2018_2025": 0.1863,
+      "yoy_std_ex_covid": 0.0893,
+      "worst_yoy": -0.402
+    },
+    "Card fees": {
+      "q2_2020_vs_q2_2019": 0.1549,
+      "quarters_to_recover": 0,
+      "yoy_std_2018_2025": 0.0338,
+      "yoy_std_ex_covid": 0.0327,
+      "worst_yoy": 0.0947
+    },
+    "Net interest income": {
+      "q2_2020_vs_q2_2019": -0.0916,
+      "quarters_to_recover": 5,
+      "yoy_std_2018_2025": 0.1454,
+      "yoy_std_ex_covid": 0.0839,
+      "worst_yoy": -0.2146
+    },
+    "Total revenue": {
+      "q2_2020_vs_q2_2019": -0.2918,
+      "quarters_to_recover": 6,
+      "yoy_std_2018_2025": 0.1419,
+      "yoy_std_ex_covid": 0.0687,
+      "worst_yoy": -0.2918
+    }
+  },
+  "margin_bridge_2019_2025": {
+    "pretax margin (start)": 0.1935,
+    "expense ratio change": -0.0118,
+    "provision ratio change": 0.0093,
+    "pretax margin (end)": 0.191
+  },
+  "eps_bridge_2019_2025": {
+    "log_total": 0.6549,
+    "revenue growth": 0.5058,
+    "pretax margin": -0.0132,
+    "tax rate": -0.0209,
+    "share count": 0.1761,
+    "other": 0.0071,
+    "share_of_eps_growth": {
+      "revenue growth": 0.772,
+      "pretax margin": -0.02,
+      "tax rate": -0.032,
+      "share count": 0.269,
+      "other": 0.011
+    }
+  },
+  "credit": {
+    "provision_to_avg_loans": {
+      "2017": 0.0398,
+      "2018": 0.0432,
+      "2019": 0.0422,
+      "2020": 0.0588,
+      "2021": -0.0175,
+      "2022": 0.0222,
+      "2023": 0.0421,
+      "2024": 0.039,
+      "2025": 0.0361
+    },
+    "worst_quarter": "2020Q1",
+    "worst_quarter_ratio": 0.2542
+  },
+  "unit_economics": {
+    "fee_per_prop_card": {
+      "2017": 49.1,
+      "2018": 51.5,
+      "2019": 58.0,
+      "2020": 67.0,
+      "2021": 74.1,
+      "2022": 82.0,
+      "2023": 92.5,
+      "2024": 103.2,
+      "2025": 117.4
+    },
+    "spend_per_card_usd": {
+      "2020": 7692.0,
+      "2021": 9326.0,
+      "2022": 10496.0,
+      "2023": 10635.0,
+      "2024": 10781.0,
+      "2025": 11158.0
+    }
+  },
+  "segments": {
+    "revenue_cagr_2022_2025": {
+      "USCS": 0.1334,
+      "CS": 0.0765,
+      "ICS": 0.1279,
+      "GMNS": 0.0622
+    },
+    "pretax_margin": {
+      "2022": {
+        "CS": 0.212,
+        "GMNS": 0.456,
+        "ICS": 0.064,
+        "USCS": 0.226
+      },
+      "2023": {
+        "CS": 0.194,
+        "GMNS": 0.494,
+        "ICS": 0.093,
+        "USCS": 0.193
+      },
+      "2024": {
+        "CS": 0.221,
+        "GMNS": 0.588,
+        "ICS": 0.09,
+        "USCS": 0.203
+      },
+      "2025": {
+        "CS": 0.217,
+        "GMNS": 0.511,
+        "ICS": 0.123,
+        "USCS": 0.196
+      }
+    }
+  },
+  "backtest": {
+    "origins": "2021Q4\u20132025Q3",
+    "mape_by_h": {
+      "Bottom-up ETS": {
+        "1": 3.06,
+        "2": 4.58,
+        "3": 3.94,
+        "4": 3.72
+      },
+      "ETS (damped, log)": {
+        "1": 2.8,
+        "2": 4.25,
+        "3": 3.67,
+        "4": 3.58
+      },
+      "SARIMA + COVID dummy": {
+        "1": 3.42,
+        "2": 5.37,
+        "3": 4.36,
+        "4": 3.9
+      },
+      "SARIMA airline": {
+        "1": 2.17,
+        "2": 3.16,
+        "3": 3.46,
+        "4": 3.1
+      },
+      "Seasonal naive": {
+        "1": 12.41,
+        "2": 11.72,
+        "3": 10.88,
+        "4": 10.23
+      },
+      "YoY carry-forward": {
+        "1": 2.27,
+        "2": 2.94,
+        "3": 4.52,
+        "4": 5.91
+      }
+    },
+    "bias_by_h": {
+      "Bottom-up ETS": {
+        "1": 0.84,
+        "2": 1.96,
+        "3": 2.52,
+        "4": 3.06
+      },
+      "ETS (damped, log)": {
+        "1": 1.04,
+        "2": 2.32,
+        "3": 2.89,
+        "4": 3.51
+      },
+      "SARIMA + COVID dummy": {
+        "1": 1.52,
+        "2": 3.26,
+        "3": 3.46,
+        "4": 3.75
+      },
+      "SARIMA airline": {
+        "1": 0.17,
+        "2": 0.37,
+        "3": 0.22,
+        "4": 0.24
+      },
+      "Seasonal naive": {
+        "1": 12.41,
+        "2": 11.72,
+        "3": 10.88,
+        "4": 10.23
+      },
+      "YoY carry-forward": {
+        "1": -1.06,
+        "2": -2.2,
+        "3": -3.7,
+        "4": -5.18
+      }
+    },
+    "dm_vs_best_h1": {
+      "Bottom-up ETS": {
+        "dm_stat": -1.022,
+        "p_value": 0.3228
+      },
+      "ETS (damped, log)": {
+        "dm_stat": -0.903,
+        "p_value": 0.3809
+      },
+      "SARIMA + COVID dummy": {
+        "dm_stat": -1.004,
+        "p_value": 0.3315
+      },
+      "Seasonal naive": {
+        "dm_stat": -5.829,
+        "p_value": 0.0
+      },
+      "YoY carry-forward": {
+        "dm_stat": -0.898,
+        "p_value": 0.3832
+      }
+    },
+    "interval_coverage_80": [
+      {
+        "covid_dummy": false,
+        "h": 1,
+        "coverage": 1.0,
+        "n": 16,
+        "median_width_pct": 26.236
+      },
+      {
+        "covid_dummy": false,
+        "h": 2,
+        "coverage": 1.0,
+        "n": 15,
+        "median_width_pct": 37.25
+      },
+      {
+        "covid_dummy": false,
+        "h": 3,
+        "coverage": 1.0,
+        "n": 14,
+        "median_width_pct": 46.363
+      },
+      {
+        "covid_dummy": false,
+        "h": 4,
+        "coverage": 1.0,
+        "n": 13,
+        "median_width_pct": 54.547
+      },
+      {
+        "covid_dummy": true,
+        "h": 1,
+        "coverage": 1.0,
+        "n": 16,
+        "median_width_pct": 16.689
+      },
+      {
+        "covid_dummy": true,
+        "h": 2,
+        "coverage": 1.0,
+        "n": 15,
+        "median_width_pct": 22.547
+      },
+      {
+        "covid_dummy": true,
+        "h": 3,
+        "coverage": 1.0,
+        "n": 14,
+        "median_width_pct": 27.563
+      },
+      {
+        "covid_dummy": true,
+        "h": 4,
+        "coverage": 1.0,
+        "n": 13,
+        "median_width_pct": 31.959
+      }
+    ]
+  },
+  "forecast_2026": {
+    "made_with_data_through": "2025Q4",
+    "model": "SARIMA airline",
+    "fy2026_sarima": 77790,
+    "fy2026_sarima_growth": 0.077,
+    "fy2026_yoy_carry": 79801,
+    "fy2026_yoy_growth": 0.1048,
+    "guidance_range": [
+      78730,
+      79452
+    ],
+    "ytd_actual_q1_q3": 58606,
+    "ytd_sarima_q1_q3": 57204,
+    "ytd_yoy_q1_q3": 58831,
+    "quarters": {
+      "2026Q1": {
+        "forecast": 18572.8,
+        "lo": 18134.7,
+        "hi": 19290.4,
+        "model_lo80": 16712.9,
+        "model_hi80": 20639.6,
+        "yoy_carry": 18745.8,
+        "actual": 18907.0,
+        "sarima_err_pct": 1.8,
+        "yoy_err_pct": 0.9
+      },
+      "2026Q2": {
+        "forecast": 18972.7,
+        "lo": 18137.1,
+        "hi": 19852.0,
+        "model_lo80": 16373.2,
+        "model_hi80": 21984.9,
+        "yoy_carry": 19728.0,
+        "actual": 19637.0,
+        "sarima_err_pct": 3.4,
+        "yoy_err_pct": -0.5
+      },
+      "2026Q3": {
+        "forecast": 19658.7,
+        "lo": 18896.6,
+        "hi": 20861.9,
+        "model_lo80": 16431.2,
+        "model_hi80": 23520.2,
+        "yoy_carry": 20357.7,
+        "actual": 20062.0,
+        "sarima_err_pct": 2.0,
+        "yoy_err_pct": -1.5
+      },
+      "2026Q4": {
+        "forecast": 20586.1,
+        "lo": 19564.1,
+        "hi": 21445.0,
+        "model_lo80": 16746.5,
+        "model_hi80": 25306.0,
+        "yoy_carry": 20969.8,
+        "actual": NaN,
+        "sarima_err_pct": NaN,
+        "yoy_err_pct": NaN
+      }
+    }
+  }
+}
