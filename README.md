@@ -5,9 +5,9 @@ and how predictable it is. All the data is collected by hand from Amex's SEC
 earnings exhibits, every number is traceable to a filing, and the analysis can be
 re-run with one command.
 
+**Live demo:** [interactive dashboard](https://raw.githack.com/Aranya2801/American-Express-Data-Analysis/main/dashboard/index.html) ·
 **Full write-up:** [`report/findings.md`](report/findings.md) ·
-**Notebook:** [`notebooks/amex_revenue_study.ipynb`](notebooks/amex_revenue_study.ipynb) ·
-**Dashboard:** `dashboard/index.html` (open it in a browser)
+**Notebook:** [`notebooks/amex_revenue_study.ipynb`](notebooks/amex_revenue_study.ipynb)
 
 ![Quarterly revenue by line](figures/fig01_revenue_mix.png)
 
